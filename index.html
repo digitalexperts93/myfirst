@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stork & Star | Premium Baby Names</title>
+    <meta name="description" content="A beautifully curated directory of newborn baby names and their meanings.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <h1 class="logo">Stork & Star <span>✨</span></h1>
+            <p class="tagline">Curated names for your little miracle</p>
+        </div>
+    </nav>
+
+    <!-- Dynamic Hero Section -->
+    <header class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Find the perfect name</h2>
+            <p>Explore beautiful meanings and origins tailored just for you.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <!-- Alphabet Filter -->
+        <section class="filter-section">
+            <div class="filter-glass-container">
+                <h3>Filter by Alphabet</h3>
+                <div class="alphabet-grid" id="alphabet-container">
+                    <!-- JavaScript will populate A-Z here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Active Filter display -->
+        <div class="results-header">
+            <h3 id="current-filter-title">Showing All Names</h3>
+            <span class="badge" id="name-count-badge">0 names found</span>
+        </div>
+
+        <!-- Names Grid -->
+        <section class="names-grid" id="names-container">
+            <!-- JavaScript will populate name cards here -->
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ for new parents | Fully customizable and dynamic</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
